@@ -70,3 +70,5 @@ The simulation runs offline. It compares inversion against 100,000 equal-area an
 - **sensitivity.csv** bounds smooth minus bowl in percentage points by independently shifting the two closures in opposite directions.
 
 The [MIT license](LICENSE) covers the original project materials. Source images remain with the cited publications.
+
+<!-- Summary of copper pad topography and hybrid bonding contact. -->
