@@ -6,7 +6,7 @@
 
 ![Geometric simulation of copper profiles and contact area versus closure. The mean-matched curves cross at 10 nm.](results/contact.png)
 
-## What the experiments establish
+## Experimental evidence for copper contact
 
 **Direct Cu–Cu coupons.** [Lu et al. (2024)](https://doi.org/10.3390/ma17092150), Figs. 1 and 3 and Table 1, examined 1 cm square coupons with a wet-etched Cu surface facing a flat Cu film. Figure 1 shows local depressions and protrusions. Figure 3 shows bonded segments adjacent to voids. After 0.5 h at 250 °C, the reported bonded fractions were 31.24%, 61.14% and 93.06% for 0.8, 2.0 and 2.7 µm films, respectively. This observable is a projected bonded **length** fraction along a 5 µm cross-section. The separate void fraction uses a cross-sectional window. The coexistence of contact and open regions motivates a spatial gap model. Neither metric calibrates the plan-view area of a patterned pad.
 
@@ -31,7 +31,7 @@ The area coordinate gives equal weight to equal annuli by area. The calculation 
 
 The exponents span smooth parabolic to progressively flatter monotone bottoms without introducing peaks. The smooth profile flattens the center and compensates nearer the rim. Its normalized mean is exactly one half because $q(1-u)=1-q(u)$. All shaped profiles share the two endpoint heights. A uniform profile cannot match two unequal endpoints, so the two uniform controls fix either the center (7 nm) or the bowl mean (5 nm) everywhere. Each jumps directly from zero to full area at twice that value. A control at the sextic mean would jump at 12 nm.
 
-## What survives the extra control?
+## Contact area at matched mean recess
 
 For the main example, all shaped profiles first touch along the rim at **6 nm** with zero area and reach full geometric contact at **14 nm**. At 10 nm, the bowl covers 6.28 µm² and the sextic covers 2.59 µm² of a 12.57 µm² disk. The 29.4 percentage point difference includes a 1 nm difference in mean recess per face.
 
